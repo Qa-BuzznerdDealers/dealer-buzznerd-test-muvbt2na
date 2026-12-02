@@ -58,6 +58,16 @@
           "ctaLabel": "Find a location",
           "ctaUrl": "/locations"
         }
+      },
+      "children": []
+    },
+    {
+      "id": "postsList",
+      "type": "postsList",
+      "props": {
+        "headingLevel": 2,
+        "count": 3,
+        "showDates": true
       }
     },
     {
@@ -121,7 +131,8 @@
           "ctaLabel": "See open positions",
           "ctaUrl": "/careers"
         }
-      }
+      },
+      "children": []
     }
   ]
 }

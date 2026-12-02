@@ -99,10 +99,10 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "/media/kenworth-ev-truck.jpg",
+                      "src": "https://vendure.aionerds.com/assets/source/2f/873082kwt7001jp_00000042354.webp",
                       "alt": "Kenworth EV Truck front view",
-                      "width": 800,
-                      "height": 600
+                      "width": 300,
+                      "height": 200
                     },
                     "caption": "Kenworth's cutting-edge electric truck",
                     "width": "full"

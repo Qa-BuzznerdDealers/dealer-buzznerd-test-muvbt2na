@@ -6,7 +6,7 @@
       "type": "hero",
       "props": {
         "eyebrow": "Sales · Parts · Service · Leasing",
-        "headline": "Trucks that work as hard as you do.",
+        "headline": "Trucks that work as hard as you do",
         "subhead": "New and used heavy-duty trucks, genuine parts and factory-trained service — from one dealer network that keeps your business moving.",
         "ctas": [
           {
@@ -237,7 +237,8 @@
           "ctaLabel": "Schedule service",
           "ctaUrl": "/service#form-service-request"
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "home-programs",
@@ -726,7 +727,8 @@
       "props": {
         "sectionId": "cta-band",
         "values": {}
-      }
+      },
+      "children": []
     }
   ]
 }

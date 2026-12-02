@@ -1,0 +1,118 @@
+{
+  "slug": "kenworth-ev-truck",
+  "title": "Kenworth EV Truck",
+  "description": "",
+  "status": "draft",
+  "date": "2026-12-02",
+  "coverImage": null,
+  "nodes": [
+    {
+      "id": "ev-truck-section",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 7
+      },
+      "children": [
+        {
+          "id": "ev-truck-row",
+          "type": "row",
+          "props": {
+            "gap": 6,
+            "stackOn": "mobile"
+          },
+          "children": [
+            {
+              "id": "ev-truck-copy",
+              "type": "column",
+              "props": {
+                "span": 7
+              },
+              "children": [
+                {
+                  "id": "ev-truck-heading",
+                  "type": "heading",
+                  "props": {
+                    "text": "Kenworth EV Truck",
+                    "headingLevel": 1,
+                    "align": "left"
+                  }
+                },
+                {
+                  "id": "ev-truck-text",
+                  "type": "text",
+                  "props": {
+                    "text": "Discover the future of trucking with the innovative Kenworth EV Truck. Offering unmatched efficiency, advanced technology, and a commitment to sustainability, this electric vehicle is engineered to reduce emissions while delivering powerful performance.",
+                    "align": "left",
+                    "width": "prose"
+                  }
+                },
+                {
+                  "id": "ev-truck-details-list",
+                  "type": "list",
+                  "props": {
+                    "heading": "Key Features",
+                    "columns": 2,
+                    "items": [
+                      {
+                        "label": "Zero Emissions",
+                        "desc": "Completely electric powertrain with zero tailpipe emissions."
+                      },
+                      {
+                        "label": "Advanced Connectivity",
+                        "desc": "Equipped with the latest driver assistance and connectivity features."
+                      },
+                      {
+                        "label": "Sustainable Design",
+                        "desc": "Built with environmentally friendly materials."
+                      },
+                      {
+                        "label": "Long Range",
+                        "desc": "Extended battery life for long-haul capabilities."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "ev-truck-buttons",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "browse-inventory"
+                      }
+                    ],
+                    "align": "left"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ev-truck-media",
+              "type": "column",
+              "props": {
+                "span": 5
+              },
+              "children": [
+                {
+                  "id": "ev-truck-image",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/media/kenworth-ev-truck.jpg",
+                      "alt": "Kenworth EV Truck front view",
+                      "width": 800,
+                      "height": 600
+                    },
+                    "caption": "Kenworth's cutting-edge electric truck",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
